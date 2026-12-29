@@ -43,12 +43,6 @@
       <scope>compile</scope>
     </dependency>
     <dependency>
-      <groupId>io.coil-kt</groupId>
-      <artifactId>coil-compose</artifactId>
-      <version>2.1.0</version>
-      <scope>compile</scope>
-    </dependency>
-    <dependency>
       <groupId>androidx.compose.material</groupId>
       <artifactId>material-icons-core</artifactId>
       <version>1.4.0</version>
@@ -64,12 +58,6 @@
       <groupId>com.airbnb.android</groupId>
       <artifactId>lottie-compose</artifactId>
       <version>6.6.7</version>
-      <scope>compile</scope>
-    </dependency>
-    <dependency>
-      <groupId>com.google.android.gms</groupId>
-      <artifactId>play-services-location</artifactId>
-      <version>21.3.0</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -109,12 +97,6 @@
       <scope>runtime</scope>
     </dependency>
     <dependency>
-      <groupId>io.coil-kt</groupId>
-      <artifactId>coil-gif</artifactId>
-      <version>2.1.0</version>
-      <scope>runtime</scope>
-    </dependency>
-    <dependency>
       <groupId>androidx.activity</groupId>
       <artifactId>activity-ktx</artifactId>
       <version>1.10.1</version>
@@ -124,18 +106,6 @@
       <groupId>com.google.accompanist</groupId>
       <artifactId>accompanist-permissions</artifactId>
       <version>0.20.3</version>
-      <scope>runtime</scope>
-    </dependency>
-    <dependency>
-      <groupId>com.github.amitshekhariitbhu.Fast-Android-Networking</groupId>
-      <artifactId>android-networking</artifactId>
-      <version>1.0.4</version>
-      <scope>runtime</scope>
-    </dependency>
-    <dependency>
-      <groupId>com.squareup.okhttp3</groupId>
-      <artifactId>okhttp</artifactId>
-      <version>4.12.0</version>
       <scope>runtime</scope>
     </dependency>
     <dependency>
@@ -190,12 +160,6 @@
       <groupId>org.opencv</groupId>
       <artifactId>opencv</artifactId>
       <version>4.12.0</version>
-      <scope>runtime</scope>
-    </dependency>
-    <dependency>
-      <groupId>com.microsoft.onnxruntime</groupId>
-      <artifactId>onnxruntime-android</artifactId>
-      <version>1.29.0</version>
       <scope>runtime</scope>
     </dependency>
   </dependencies>
